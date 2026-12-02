@@ -607,3 +607,14 @@ p { color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
   .footer__grid { grid-template-columns: 1fr; }
   .hero-actions .btn { width: 100%; }
 }
+
+
+/* FINAL TYPOGRAPHY OVERRIDE: use Manrope consistently across the entire site */
+:root {
+  --font-sans: 'Manrope', sans-serif;
+  --font-serif: 'Manrope', sans-serif;
+  --font-num: 'Manrope', sans-serif;
+}
+html, body, body *, body *::before, body *::after {
+  font-family: 'Manrope', sans-serif !important;
+}
