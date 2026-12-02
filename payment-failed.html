@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Failed | Paavan Yatra Tours and Travels</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="section--alt">
+  <main class="section">
+    <div class="wrap" style="max-width:580px;">
+      <div class="pkg-box text-center">
+        <div style="font-size:48px;margin-bottom:12px;">⚠️</div>
+        <h1 style="font-size:30px;color:var(--red);margin-bottom:10px;">Payment Not Completed</h1>
+        <p id="pfReason" style="margin-bottom:22px;">Your payment could not be completed or was cancelled.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button type="button" onclick="history.back()" class="btn btn--primary" style="flex:1;">Retry Payment</button>
+          <a href="https://wa.me/919324829663?text=Hello%20Paavan%20Yatra!%20My%20online%20payment%20did%20not%20complete.%20Please%20assist." target="_blank" rel="noopener noreferrer" class="btn btn--wa" style="flex:1;">Get Help on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    const reason = new URLSearchParams(window.location.search).get('reason');
+    if (reason) document.getElementById('pfReason').textContent = 'Reason: ' + reason;
+  </script>
+</body>
+</html>

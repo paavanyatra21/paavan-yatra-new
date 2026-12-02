@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Confirmed | Paavan Yatra Tours and Travels</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="section--alt">
+  <main class="section">
+    <div class="wrap" style="max-width:640px;">
+      <div class="pkg-box text-center">
+        <div style="font-size:48px;margin-bottom:12px;">✅</div>
+        <h1 style="font-size:32px;color:var(--green);margin-bottom:10px;">Payment Verified</h1>
+        <p style="margin-bottom:22px;">Thank you! Your payment has been verified by our server. Hotel and vehicle availability will be confirmed by our team on WhatsApp.</p>
+        <div class="calc-summary" style="text-align:left;" id="psDetails"></div>
+        <div class="notice-box notice-box--blue" id="psBalanceNote" style="text-align:left;"></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;">
+          <a id="psWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--wa" style="flex:1;">Send Confirmation on WhatsApp ↗</a>
+          <a href="index.html" class="btn btn--outline" style="flex:1;">Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/packages-data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    const q = new URLSearchParams(window.location.search);
+    const bid = q.get('bookingId') || 'N/A';
+    const pid = q.get('paymentId') || 'N/A';
+    const pkg = q.get('pkg') || 'Tour Package';
+    const paid = Number(q.get('paid') || 0);
+    const bal = Number(q.get('balance') || 0);
+    document.getElementById('psDetails').innerHTML = `
+      <div class="calc-line"><span>Booking Reference</span><strong>${PY.esc(bid)}</strong></div>
+      <div class="calc-line"><span>Razorpay Payment ID</span><strong>${PY.esc(pid)}</strong></div>
+      <div class="calc-line"><span>Package</span><strong>${PY.esc(pkg)}</strong></div>
+      <div class="calc-line"><span>Amount Paid</span><strong style="color:var(--green);">${PY.inr(paid)}</strong></div>
+      <div class="calc-total"><span>Remaining Balance</span><strong>${PY.inr(bal)}</strong></div>
+    `;
+    document.getElementById('psBalanceNote').innerHTML = bal > 0
+      ? 'Remaining balance of <strong>' + PY.inr(bal) + '</strong> is payable after hotel check-in, per Paavan Yatra booking terms.'
+      : 'Full 100% payment received. Zero remaining balance.';
+    const waMsg = `Hello Paavan Yatra! My payment is complete.\nBooking Ref: ${bid}\nPayment ID: ${pid}\nPackage: ${pkg}\nPaid: ${PY.inr(paid)}\nRemaining Balance: ${PY.inr(bal)}\nPlease confirm hotel and vehicle details.`;
+    document.getElementById('psWaBtn').href = PY.waUrl(waMsg);
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customised Tours Across India | Paavan Yatra Tours and Travels</title>
+  <meta name="description" content="Design your own domestic holiday package across India with Paavan Yatra Tours and Travels. Flexible dates, hotels, vehicles and budgets.">
+  <meta name="theme-color" content="#086cb7">
+  <link rel="canonical" href="https://paavanyatra.website/customised-tours.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="wrap header__inner">
+      <a href="index.html" class="brand"><img src="public/images/logo.png" alt="Paavan Yatra logo" class="brand__logo" width="48" height="48"><span class="brand__text"><span class="brand__name">Paavan Yatra</span><span class="brand__tagline">Tours &amp; Travels</span></span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="index.html#destinations" class="nav__link">Destinations</a>
+        <a href="index.html#packages" class="nav__link">Tour Packages</a>
+        <a href="customised-tours.html" class="nav__link active">Customised Tours</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="contact.html" class="nav__link">Contact Us</a>
+        <a href="https://wa.me/919324829663" target="_blank" rel="noopener noreferrer" class="btn btn--wa btn--sm nav__cta">WhatsApp Enquiry</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" style="min-height:280px;">
+      <img src="public/images/destinations/malvan-tarkarli-scuba-diving.jpg" alt="Customised Holidays" class="page-hero__bg">
+      <div class="page-hero__overlay"></div>
+      <div class="wrap page-hero__inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Customised Tours</span></div>
+        <h1>Customised Holiday Packages Across India</h1>
+        <p style="color:#d8ecfb;margin-top:8px;">Every trip tailored to your dates, group size, hotel category and travel pace.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="pkg-box">
+            <h2>How Customisation Works</h2>
+            <ol class="inc-list" style="margin-top:12px;">
+              <li>Choose any destination in India (Goa, Kerala, Rajasthan, Himachal, Kashmir, Maharashtra &amp; more)</li>
+              <li>Pick Standard, Premium or 3-Star+ hotels</li>
+              <li>Select Sedan, Ertiga, Innova Crysta or Tempo Traveller</li>
+              <li>Receive a complete written itinerary &amp; transparent quotation on WhatsApp</li>
+            </ol>
+          </div>
+        </div>
+        <form class="form-card" id="customTripForm">
+          <h3 style="margin-bottom:14px;">Request a Customised Tour</h3>
+          <div class="form-row-2">
+            <div class="form-group"><label for="ctName">Full Name *</label><input id="ctName" type="text" class="form-control" required></div>
+            <div class="form-group"><label for="ctPhone">WhatsApp Number *</label><input id="ctPhone" type="tel" class="form-control" required></div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group"><label for="ctDest">Destination *</label><input id="ctDest" type="text" class="form-control" required placeholder="e.g., Kerala, Goa, Himachal"></div>
+            <div class="form-group"><label for="ctDate">Travel Date</label><input id="ctDate" type="date" class="form-control"></div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group"><label for="ctAdults">Adults</label><input id="ctAdults" type="number" class="form-control" min="1" value="2"></div>
+            <div class="form-group"><label for="ctChildren">Children</label><input id="ctChildren" type="number" class="form-control" min="0" value="0"></div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group"><label for="ctDays">Number of Days</label><input id="ctDays" type="text" class="form-control" placeholder="e.g., 5 Days / 4 Nights"></div>
+            <div class="form-group"><label for="ctBudget">Estimated Budget</label><input id="ctBudget" type="text" class="form-control" placeholder="e.g., ₹15,000/person"></div>
+          </div>
+          <div class="form-group"><label for="ctNotes">Additional Requirements</label><textarea id="ctNotes" rows="3" class="form-control"></textarea></div>
+          <button type="submit" class="btn btn--wa btn--full btn--lg">Send Enquiry on WhatsApp ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__bottom" style="border-top:none;">
+      <span>© <span id="year"></span> Paavan Yatra Tours and Travels.</span>
+      <a href="index.html">← Home</a>
+    </div>
+  </footer>
+  <script src="assets/js/packages-data.js"></script>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>
