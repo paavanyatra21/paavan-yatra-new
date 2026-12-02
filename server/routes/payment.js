@@ -126,15 +126,15 @@ router.post('/verify-payment', async (req, res) => {
   }
 });
 
-router.post('/webhook', express.raw({ type: 'application/json' }), async (req, res) => {
+router.post('/webhook', async (req, res) => {
   try {
     const webhookSecret = process.env.RAZORPAY_WEBHOOK_SECRET;
     const sig = req.headers['x-razorpay-signature'];
     if (!webhookSecret || !sig) return res.status(400).send('Webhook secret or signature missing');
-    const expected = crypto.createHmac('sha256', webhookSecret).update(req.body).digest('hex');
+    const expected = crypto.createHmac('sha256', webhookSecret).update(req.rawBody || Buffer.alloc(0)).digest('hex');
     const a = Buffer.from(String(sig), 'hex'), b = Buffer.from(expected, 'hex');
     if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return res.status(400).send('Invalid webhook signature');
-    const event = JSON.parse(req.body.toString('utf8'));
+    const event = JSON.parse((req.rawBody || Buffer.alloc(0)).toString('utf8'));
     const entity = event.payload && event.payload.payment && event.payload.payment.entity;
     if (!entity) return res.json({ ok: true });
     const booking = await store.findBookingByOrderId(entity.order_id);
