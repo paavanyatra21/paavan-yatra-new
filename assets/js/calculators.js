@@ -72,7 +72,7 @@ window.PY_CALCULATORS = {
       </div>` : ''}
       <div style="display:flex;flex-direction:column;gap:10px;">
         <button type="button" class="btn btn--wa btn--full" id="btnEnquireWA">Enquire on WhatsApp ↗</button>
-        ${allowOnline ? `<button type="button" class="btn btn--primary btn--full" id="btnPayNow">Pay Now (Razorpay) →</button>` : ''}
+        ${allowOnline ? `<button type="button" class="btn btn--primary btn--full" id="btnPayNow">Request Payment Link on WhatsApp →</button>` : ''}
       </div>
       <p style="font-size:11px;color:var(--muted);margin-top:10px;text-align:center;">Final prices &amp; upgrades are subject to hotel/vehicle availability and confirmation.</p>
     `;
