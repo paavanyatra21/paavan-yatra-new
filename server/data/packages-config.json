@@ -1,0 +1,95 @@
+{
+  "packages": {
+    "ganpatipule-ratnagiri": {
+      "status": "Confirmed",
+      "baseAdult": 5499,
+      "upgrades": { "acBusPerPax": 1000, "stdAcRoom": 500, "deluxeAcRoom": 1500, "acVehicle": 500 }
+    },
+    "konkan-darshan": {
+      "status": "Confirmed",
+      "marginPercent": 19,
+      "internalCosts": {
+        "hotelStandard": 1500,
+        "hotelPremium": 2700,
+        "hotelThreeStar": 3500,
+        "breakfastPerPerson": 80,
+        "breakfastCount": 4,
+        "waterSportsPerPerson": 1000,
+        "contingencyPerPerson": 300,
+        "pickupSedan": 1500,
+        "ratnagiriSightseeingSedan": 3500,
+        "ganpatipuleToMalvanSedan": 8000,
+        "ganpatipuleToMalvanErtiga": 9000,
+        "malvanSightseeing": 3000
+      },
+      "sellingSlabs": {
+        "standard": { "p2": 9000, "p4": 6400, "p6": 5600 },
+        "premium": { "p2": 10300, "p4": 7700, "p6": 6800 },
+        "threestar": { "p2": 12100, "p4": 9500, "p6": 8600 }
+      },
+      "optionalTicketsPerPerson": 2000
+    },
+    "dapoli-private-tour": {
+      "status": "Confirmed",
+      "groupRates": { "2": 5599, "4": 5299, "6": 4999, "8": 4799 },
+      "upgrades": { "acBusPerPax": 800, "acRoom": 500, "acVehicle": 500 }
+    },
+    "malvan-tarkarli": {
+      "status": "Confirmed",
+      "basePerPerson": 5499,
+      "upgrades": { "acBusPerPax": 1000, "stdAcRoom": 500, "deluxeAcRoom": 1500, "acVehicle": 500, "devbagExtensionPerPax": 700 }
+    },
+    "mahabaleshwar-weekend": {
+      "status": "Confirmed",
+      "basePerPerson": 5999,
+      "upgrades": { "acBusPerPax": 1000, "acRoom": 500, "acSharingSightseeingPerPax": 250, "privateSightseeingPerPax": 1500 }
+    },
+    "nashik-trimbakeshwar": {
+      "status": "Provisional",
+      "starting2A": { "standard": 4499, "premium": 5499, "luxury": 6499 },
+      "internalHotels": { "standard": 2000, "premium": 3250, "luxury": 4500 },
+      "optionalBusPerPax": 1500
+    },
+    "3-jyotirlinga-yatra": {
+      "status": "Confirmed",
+      "markupPercent": 20,
+      "contingencyPerPax": 500,
+      "hotelsPerRoomNight": { "standard": 1800, "premium": 2800, "luxury": 4500 },
+      "vehicles": {
+        "pune": { "sedan": 15500, "ertiga": 19500, "innova": 25500, "two_sedans": 31000, "innova_sedan": 41000, "tt12": 38000, "tt15": 43000 },
+        "mumbai": { "sedan": 18500, "ertiga": 23000, "innova": 29000, "two_sedans": 37000, "innova_sedan": 47500, "tt12": 43000, "tt15": 48000 }
+      }
+    },
+    "diveagar-1n2d": {
+      "status": "Confirmed",
+      "internalHotels": { "standard": 1700, "premium": 3500, "luxury": 5000 },
+      "selling": {
+        "mumbai": { "2": { "standard": 16500, "premium": 18600, "luxury": 20400 }, "4": { "standard": 19700, "premium": 24000, "luxury": 27600 }, "6": { "standard": 26600, "premium": 33000, "luxury": 38400 } },
+        "pune": { "2": { "standard": 14700, "premium": 16800, "luxury": 18600 }, "4": { "standard": 17900, "premium": 22200, "luxury": 25800 }, "6": { "standard": 24800, "premium": 31200, "luxury": 36600 } }
+      }
+    },
+    "diveagar-2n3d": {
+      "status": "Confirmed",
+      "internalHotels": { "standard": 1700, "premium": 3500, "luxury": 5000 },
+      "selling": {
+        "mumbai": { "2": { "standard": 23300, "premium": 27600, "luxury": 31200 }, "4": { "standard": 28600, "premium": 37200, "luxury": 44400 }, "6": { "standard": 38700, "premium": 51600, "luxury": 62400 } },
+        "pune": { "2": { "standard": 20300, "premium": 24600, "luxury": 28200 }, "4": { "standard": 25600, "premium": 34200, "luxury": 41400 }, "6": { "standard": 35700, "premium": 48600, "luxury": 59400 } }
+      }
+    },
+    "goa-highlights": {
+      "status": "Confirmed",
+      "internalHotelsPerNight": { "standard": 2000, "premium": 4000, "luxury": 7000 },
+      "dabolimSelling2A": {
+        "standard": { "sedan": 18000, "ertiga": 19500, "innova": 22500 },
+        "premium": { "sedan": 25000, "ertiga": 26500, "innova": 30000 },
+        "luxury": { "sedan": 36000, "ertiga": 37500, "innova": 40500 }
+      },
+      "mopaPickupStatus": "Awaiting quotation"
+    },
+    "goa-complete": {
+      "status": "Awaiting quotation",
+      "internalHotelsPerNight": { "standard": 2000, "premium": 4000, "luxury": 7000 },
+      "southGoaSightseeingStatus": "Awaiting quotation"
+    }
+  }
+}
