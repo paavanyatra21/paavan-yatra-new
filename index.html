@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paavan Yatra Tours and Travels | Domestic Holiday Packages &amp; Customised Tours</title>
+  <meta name="description" content="Paavan Yatra Tours and Travels offers thoughtfully planned domestic holiday packages, weekend getaways, family vacations, pilgrimage tours and customised trips across India. Your journey, our responsibility.">
+  <meta name="theme-color" content="#086cb7">
+  <meta property="og:title" content="Paavan Yatra Tours and Travels | Your Journey, Our Responsibility">
+  <meta property="og:description" content="Explore holiday packages, calculate instant trip prices, enquire on WhatsApp and book securely online with Paavan Yatra.">
+  <meta property="og:image" content="public/images/destinations/ganpatipule-temple-beach-aerial.jpg">
+  <meta property="og:url" content="https://paavanyatra.website/">
+  <link rel="canonical" href="https://paavanyatra.website/">
+  <!-- Paavan Yatra favicon: stable PNG for Google Search and SVG for modern browsers -->
+  <link rel="icon" type="image/png" sizes="200x200" href="/public/images/logo.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="shortcut icon" type="image/png" href="/public/images/logo.png">
+  <link rel="apple-touch-icon" href="/public/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="topbar">
+    <div class="wrap topbar__inner">
+      <div class="topbar__left">
+        <span>✨ Your journey, our responsibility.</span>
+        <span>📞 Call / WhatsApp: <a href="tel:+919324829663">+91 93248 29663</a></span>
+      </div>
+      <div class="topbar__right">
+        
+        <a href="https://www.instagram.com/paavan.yatra/" target="_blank" rel="noopener noreferrer">@paavan.yatra</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="wrap header__inner">
+      <a href="index.html" class="brand">
+        <img src="public/images/logo.png" alt="Paavan Yatra Tours and Travels logo" class="brand__logo" width="48" height="48">
+        <span class="brand__text">
+          <span class="brand__name">Paavan Yatra</span>
+          <span class="brand__tagline">Tours &amp; Travels</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav__link active">Home</a>
+        <a href="#destinations" class="nav__link">Destinations</a>
+        <a href="#packages" class="nav__link">Tour Packages</a>
+        <a href="customised-tours.html" class="nav__link">Customised Tours</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="contact.html" class="nav__link">Contact Us</a>
+        <a href="https://wa.me/919324829663?text=Hello%20Paavan%20Yatra%20Tours%20and%20Travels!%20I%20would%20like%20to%20enquire%20about%20your%20holiday%20packages." target="_blank" rel="noopener noreferrer" class="btn btn--wa btn--sm nav__cta">WhatsApp Enquiry</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. ANIMATED FULL-WIDTH HERO SLIDER -->
+    <section class="hero-slider" id="home" aria-label="Featured Destinations">
+      <div class="hero-slides" id="heroSlides"></div>
+      <div class="hero-slider__overlay"></div>
+
+      <div class="hero-slider__content">
+        <div class="wrap hero-slider__grid">
+          <div>
+            <span class="hero-badge">✦ Domestic Holidays · Family · Group · Custom Tours</span>
+            <h1 class="hero-title">Memorable Holidays Across India, <em>Crafted With Care.</em></h1>
+            <p class="hero-desc">Discover beaches, hill stations, heritage trails and sacred pilgrimages with transparent pricing, instant package calculators and dedicated trip support.</p>
+            <div class="hero-actions">
+              <a href="#packages" class="btn btn--white btn--lg">Explore Packages ↗</a>
+              <a href="https://wa.me/919324829663?text=Hello%20Paavan%20Yatra%20Tours%20and%20Travels!%20Please%20help%20me%20plan%20a%20holiday%20package." target="_blank" rel="noopener noreferrer" class="btn btn--wa btn--lg">WhatsApp Enquiry</a>
+            </div>
+            <div class="hero-trust">
+              <span>✓ Instant Price Calculators</span>
+              <span>✓ 50% Advance Booking</span>
+              <span>✓ Transparent Inclusions</span>
+            </div>
+          </div>
+
+          <!-- Right-hand Destination Spotlight -->
+          <div class="hero-dest-panel" aria-live="polite">
+            <span class="hero-dest-panel__label" id="heroDestTag">Featured Destination</span>
+            <h2 class="hero-dest-panel__title" id="heroDestName">Ganpatipule</h2>
+            <p class="hero-dest-panel__sub" id="heroDestSub">Sacred coastal shrine, golden sands and serene sunsets.</p>
+            <div class="hero-dest-panel__meta">
+              <strong id="heroDestPrice">Starting ₹5,499</strong>
+              <a href="destinations/ganpatipule.html" id="heroDestLink" style="color:#fff;font-weight:700;text-decoration:underline;">View Destination →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-controls">
+        <div class="wrap hero-controls__inner">
+          <div class="hero-dots" id="heroDots"></div>
+          <div class="hero-arrows">
+            <button type="button" class="hero-arrow" id="heroPrev" aria-label="Previous destination">‹</button>
+            <button type="button" class="hero-arrow" id="heroNext" aria-label="Next destination">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip">
+      <div class="wrap trust-strip__grid">
+        <div class="trust-item"><strong>Instant Calculators</strong><span>Transparent per-person &amp; group pricing</span></div>
+        <div class="trust-item"><strong>50% Advance Policy</strong><span>Pay 50% to confirm, 50% after check-in</span></div>
+        <div class="trust-item"><strong>Direct WhatsApp Support</strong><span>Quick assistance on +91 93248 29663</span></div>
+        <div class="trust-item"><strong>Flexible Customisation</strong><span>Tailored itineraries across India</span></div>
+      </div>
+    </div>
+
+    <!-- 2. EXPLORE HOLIDAY PACKAGES (ALL + FILTERABLE) -->
+    <section class="section" id="packages">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Explore Holiday Packages</span>
+          <h2>Find the right package for your next trip.</h2>
+          <p class="section__sub">Filter by travel style, inspect complete day-wise itineraries and calculate your exact trip cost in seconds.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter tour packages">
+          <button type="button" class="filter-btn active" data-filter="all">All Packages (11)</button>
+          <button type="button" class="filter-btn" data-filter="bestseller">Best-Selling</button>
+          <button type="button" class="filter-btn" data-filter="weekend">Weekend Getaways</button>
+          <button type="button" class="filter-btn" data-filter="family">Family Holidays</button>
+          <button type="button" class="filter-btn" data-filter="group">Group Tours</button>
+          <button type="button" class="filter-btn" data-filter="custom">Customisable</button>
+        </div>
+
+        <div class="grid-3" id="explorePkgGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. POPULAR DESTINATIONS -->
+    <section class="section section--alt" id="destinations">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Popular Destinations</span>
+          <h2>Discover inspiring places to visit.</h2>
+          <p class="section__sub">From peaceful beaches and misty hill stations to historic forts and sacred shrines — explore our curated destination guides.</p>
+        </div>
+        <div class="grid-4" id="destGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. BEST-SELLING TOUR PACKAGES -->
+    <section class="section" id="bestselling">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Traveller Favourites</span>
+          <h2>Best-Selling Tour Packages</h2>
+          <p class="section__sub">Our most requested short breaks and multi-day itineraries with instant calculator support.</p>
+        </div>
+        <div class="grid-3" id="bestsellingGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. WEEKEND GETAWAYS -->
+    <section class="section section--blue" id="weekend">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Short Breaks</span>
+          <h2>Weekend Getaways</h2>
+          <p class="section__sub">1 Night / 2 Days departures from Mumbai and Pune designed for effortless weekend escapes.</p>
+        </div>
+        <div class="grid-3" id="weekendGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. FAMILY HOLIDAY PACKAGES -->
+    <section class="section" id="family">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Together Time</span>
+          <h2>Family Holiday Packages</h2>
+          <p class="section__sub">Comfortable accommodations, child-friendly pacing and clear family room calculations.</p>
+        </div>
+        <div class="grid-3" id="familyGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. GROUP TOURS -->
+    <section class="section section--alt" id="group">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Travel Together</span>
+          <h2>Group Tours</h2>
+          <p class="section__sub">Ideal for friends, corporate outings and extended family groups with SUVs and Tempo Travellers.</p>
+        </div>
+        <div class="grid-3" id="groupGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. CUSTOMISED HOLIDAY EXPERIENCES -->
+    <section class="section" id="customised">
+      <div class="wrap contact-grid">
+        <div>
+          <span class="eyebrow">Tailor-Made Holidays</span>
+          <h2>Customised Holiday Experiences Across India</h2>
+          <p style="margin:14px 0 18px;">Looking for a trip beyond our standard itineraries — such as Kerala, Rajasthan, Himachal, Kashmir, Uttarakhand or a bespoke family celebration? We design holidays around your dates, hotel preference, vehicle type and budget.</p>
+          <ol class="inc-list" style="margin-bottom:24px;">
+            <li>Flexible travel dates and departure cities</li>
+            <li>Choice of Standard, Premium or Luxury hotels</li>
+            <li>Private Sedan, SUV or Tempo Traveller options</li>
+            <li>Transparent written quotation before any payment</li>
+          </ol>
+          <a href="customised-tours.html" class="btn btn--primary">Explore Customised Tours →</a>
+        </div>
+        <div class="pkg-box" style="margin:0;background:var(--blue-tint);">
+          <h3>Plan Any Destination in India</h3>
+          <p style="margin:10px 0 18px;font-size:14px;">Tell us where you want to go and our team will craft a clear day-wise plan with transparent inclusions and pricing.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px;">
+            <div class="pkg-chip">🏖️ Beach Holidays</div>
+            <div class="pkg-chip">⛰️ Hill Stations</div>
+            <div class="pkg-chip">🛕 Pilgrimage Yatras</div>
+            <div class="pkg-chip">🏰 Heritage Trails</div>
+            <div class="pkg-chip">👨‍👩‍👧‍👦 Family Vacations</div>
+            <div class="pkg-chip">🚌 Corporate &amp; Groups</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. WHY CHOOSE PAAVAN YATRA -->
+    <section class="section section--alt" id="why-us">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Why Choose Paavan Yatra</span>
+          <h2>Travel backed by clarity and care.</h2>
+        </div>
+        <div class="grid-3">
+          <div class="feature-card">
+            <div class="feature-card__icon">🧮</div>
+            <h3>Honest Price Calculators</h3>
+            <p>Calculate adult, child, room and vehicle upgrades live before you enquire — no guesswork or hidden surprises.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">📄</div>
+            <h3>Clear Inclusions &amp; Exclusions</h3>
+            <p>Every package states exactly what is covered and what is excluded so you can book with complete peace of mind.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">💳</div>
+            <h3>50% Advance Booking</h3>
+            <p>Confirm your trip with a 50% advance payment and pay the remaining 50% after hotel check-in, per our booking terms.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">🚐</div>
+            <h3>Right-Sized Vehicles</h3>
+            <p>From Sedans and Ertiga SUVs to Innova Crysta and Tempo Travellers, matched safely to your passenger count.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">💬</div>
+            <h3>Direct WhatsApp Assistance</h3>
+            <p>Speak directly with our travel team on +91 93248 29663 for itinerary adjustments, availability and support.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">🛡️</div>
+            <h3>Your Journey, Our Responsibility</h3>
+            <p>We verify availability and confirm hotel &amp; transport arrangements in writing before requesting booking payment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. HOW BOOKING WORKS -->
+    <section class="section" id="how-it-works">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Simple 4-Step Process</span>
+          <h2>How Booking Works</h2>
+        </div>
+        <div class="grid-4">
+          <div class="step-card">
+            <span class="step-card__num">1.</span>
+            <h3>Choose &amp; Calculate</h3>
+            <p>Pick your destination package, select travellers, hotel category and upgrades in the live calculator.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-card__num">2.</span>
+            <h3>Enquire on WhatsApp</h3>
+            <p>Send your pre-filled trip summary to +91 93248 29663 so we can verify hotel and vehicle availability.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-card__num">3.</span>
+            <h3>Pay 50% Advance</h3>
+            <p>Confirm your booking securely by paying 50% advance (or 100% full payment) via Razorpay.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-card__num">4.</span>
+            <h3>Travel &amp; Pay Balance</h3>
+            <p>Enjoy your holiday with our support and settle the remaining 50% balance after hotel check-in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. GENUINE CUSTOMER TESTIMONIALS -->
+    <section class="section section--blue" id="testimonials">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Guest Feedback</span>
+          <h2>Traveller Stories &amp; Reviews</h2>
+          <p class="section__sub">We publish only genuine, verified guest testimonials. Have you travelled with Paavan Yatra? Share your experience with us!</p>
+        </div>
+        <div class="pkg-box text-center" style="max-width:760px;margin-inline:auto;">
+          <h3 style="margin-bottom:10px;">Verified Customer Testimonials Coming Soon</h3>
+          <p style="margin-bottom:20px;">We do not display fabricated reviews. Real feedback from our recent travellers on Instagram and WhatsApp will be published here once approved by guests.</p>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <a href="https://www.instagram.com/paavan.yatra/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">View @paavan.yatra on Instagram</a>
+            <a href="https://wa.me/919324829663?text=Hello%20Paavan%20Yatra!%20I%20would%20like%20to%20share%20my%20trip%20feedback." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Share Your Review on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FREQUENTLY ASKED QUESTIONS -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">FAQs</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="accordion">
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">How does the 50% advance payment policy work?<span class="acc-icon">+</span></button>
+            <div class="acc-body">To confirm a booking, 50% advance payment is required after checking availability. The remaining 50% balance is payable after hotel check-in, in accordance with Paavan Yatra's booking terms. You may also choose to pay 100% upfront if you prefer.</div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">Are the calculator prices final?<span class="acc-icon">+</span></button>
+            <div class="acc-body">The calculators provide an accurate estimate based on current package rules, group size, room requirements and selected upgrades. Final availability and confirmation are always verified with hotels and transport operators before you complete payment.</div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">Can I customise a tour package for my family or group?<span class="acc-icon">+</span></button>
+            <div class="acc-body">Yes! Every package supports upgrades or customisations, and you can also submit the Custom Trip Enquiry Form below for destinations anywhere across India.</div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-btn" aria-expanded="false">How is child pricing calculated?<span class="acc-icon">+</span></button>
+            <div class="acc-body">Child pricing depends on the specific package (for instance, Ganpatipule and Dapoli offer complimentary stays for 0–4 years and 50% for 5–9 years, whereas Goa and Nashik have configurable child policies). Each package calculator asks for child ages and applies the exact policy for that package.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13 & 14. CUSTOMISED TRIP ENQUIRY FORM & WHATSAPP CONTACT SECTION -->
+    <section class="section section--alt" id="custom-enquiry">
+      <div class="wrap contact-grid">
+        <div>
+          <span class="eyebrow">Custom Trip Enquiry</span>
+          <h2>Plan Your Customised Holiday</h2>
+          <p style="margin:12px 0 24px;">Share your travel preferences and submit to prepare a pre-filled WhatsApp message addressed directly to our team.</p>
+
+          <div class="pkg-box" style="margin-bottom:20px;">
+            <h3 style="margin-bottom:12px;">Direct WhatsApp &amp; Call Support</h3>
+            <p style="margin-bottom:14px;">Prefer to speak directly or send your dates on chat?</p>
+            <p style="margin-bottom:8px;"><strong>WhatsApp / Call:</strong> <a href="tel:+919324829663" style="color:var(--blue);font-weight:700;">+91 93248 29663</a></p>
+            <p style="margin-bottom:16px;"><strong>Instagram:</strong> <a href="https://www.instagram.com/paavan.yatra/" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">@paavan.yatra</a></p>
+            <a href="https://wa.me/919324829663?text=Hello%20Paavan%20Yatra%20Tours%20and%20Travels!%20I%20would%20like%20to%20plan%20a%20customised%20trip." target="_blank" rel="noopener noreferrer" class="btn btn--wa btn--full">Chat on WhatsApp Now</a>
+          </div>
+        </div>
+
+        <form class="form-card" id="customTripForm">
+          <h3 style="margin-bottom:6px;">Customised Trip Enquiry Form</h3>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:18px;">Submitting opens WhatsApp with your details ready to send to +91 93248 29663.</p>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="ctName">Full Name *</label>
+              <input id="ctName" type="text" class="form-control" required placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label for="ctPhone">WhatsApp Number *</label>
+              <input id="ctPhone" type="tel" class="form-control" required placeholder="+91 XXXXX XXXXX">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="ctDest">Destination *</label>
+              <input id="ctDest" type="text" class="form-control" required placeholder="e.g., Goa, Nashik, Kerala, Konkan">
+            </div>
+            <div class="form-group">
+              <label for="ctDate">Travel Date</label>
+              <input id="ctDate" type="date" class="form-control">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="ctAdults">Number of Adults</label>
+              <input id="ctAdults" type="number" class="form-control" min="1" value="2">
+            </div>
+            <div class="form-group">
+              <label for="ctChildren">Number of Children</label>
+              <input id="ctChildren" type="number" class="form-control" min="0" value="0">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="ctDays">Number of Days</label>
+              <input id="ctDays" type="text" class="form-control" placeholder="e.g., 3 Days / 2 Nights">
+            </div>
+            <div class="form-group">
+              <label for="ctBudget">Estimated Budget</label>
+              <input id="ctBudget" type="text" class="form-control" placeholder="e.g., ₹8,000 per person">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="ctNotes">Additional Requirements</label>
+            <textarea id="ctNotes" rows="3" class="form-control" placeholder="Hotel preference, AC/Non-AC transport, pickup city, etc."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--wa btn--full btn--lg">Send Enquiry on WhatsApp ↗</button>
+          <p style="font-size:11.5px;color:var(--muted);margin-top:10px;text-align:center;">Your enquiry is sent only when you press Send inside WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. PROFESSIONAL FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:12px;">
+          <img src="public/images/logo.png" alt="Paavan Yatra logo" class="brand__logo" width="44" height="44">
+          <span class="brand__text">
+            <span class="brand__name" style="color:#fff;">Paavan Yatra</span>
+            <span class="brand__tagline" style="color:#9ad3ff;">Tours &amp; Travels</span>
+          </span>
+        </a>
+        <p style="color:#d8ecfb;font-size:14px;font-style:italic;margin-bottom:10px;">Your journey, our responsibility.</p>
+        <p style="color:rgba(255,255,255,0.7);font-size:13px;">Domestic holiday packages, weekend getaways, family vacations, group tours and pilgrimage journeys across India.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Destinations</h4>
+        <a href="destinations/ganpatipule.html">Ganpatipule</a>
+        <a href="destinations/malvan-tarkarli.html">Malvan &amp; Tarkarli</a>
+        <a href="destinations/devgad.html">Devgad</a>
+        <a href="destinations/ratnagiri.html">Ratnagiri</a>
+        <a href="destinations/dapoli.html">Dapoli</a>
+        <a href="destinations/goa.html">Goa</a>
+        <a href="destinations/nashik.html">Nashik &amp; Trimbakeshwar</a>
+        <a href="destinations/mahabaleshwar.html">Mahabaleshwar</a>
+      </div>
+
+      <div class="footer__links">
+        <h4>Popular Packages</h4>
+        <a href="packages/ganpatipule-ratnagiri.html">Ganpatipule – Ratnagiri</a>
+        <a href="packages/konkan-darshan.html">Konkan Darshan (4N/5D)</a>
+        <a href="packages/malvan-tarkarli.html">Malvan – Tarkarli</a>
+        <a href="packages/mahabaleshwar-weekend.html">Mahabaleshwar Weekend</a>
+        <a href="packages/goa-highlights.html">Goa Highlights (3N/4D)</a>
+        <a href="packages/nashik-trimbakeshwar.html">Nashik Jyotirling</a>
+        <a href="packages/3-jyotirlinga-yatra.html">3 Jyotirlinga Yatra</a>
+      </div>
+
+      <div class="footer__links">
+        <h4>Company &amp; Support</h4>
+        <a href="about.html">About Us</a>
+        <a href="customised-tours.html">Customised Tours</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="admin/login.html">Admin Dashboard</a>
+        <a href="https://wa.me/919324829663" target="_blank" rel="noopener noreferrer">WhatsApp: +91 93248 29663</a>
+        <a href="https://www.instagram.com/paavan.yatra/" target="_blank" rel="noopener noreferrer">Instagram: @paavan.yatra</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+        <span>© <span id="year"></span> Paavan Yatra Tours and Travels. All rights reserved.</span>
+        <span>Website: https://paavanyatra.website</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="fab-wa" href="https://wa.me/919324829663?text=Hello%20Paavan%20Yatra%20Tours%20and%20Travels!%20I%20would%20like%20to%20enquire%20about%20a%20tour%20package." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M5.077 20.154A11.939 11.939 0 0 0 12 22.5c5.799 0 10.5-4.701 10.5-10.5S17.799 1.5 12 1.5 1.5 6.201 1.5 12c0 2.37.698 4.579 1.902 6.423l-1.312 4.808 4.987-2.077z"/></svg>
+  </a>
+
+  <script src="assets/js/packages-data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
