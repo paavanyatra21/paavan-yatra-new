@@ -3,4 +3,7 @@ Allow: /
 Disallow: /admin/
 Disallow: /server/
 
+User-agent: OAI-SearchBot
+Allow: /
+
 Sitemap: https://paavanyatra.website/sitemap.xml
